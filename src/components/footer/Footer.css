@@ -1,0 +1,345 @@
+.footer {
+    background-color: #002266;
+    padding: 40px;
+    border-radius: 22px;
+    margin: 20px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-one {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-bottom: 5%;
+    width: 320px;
+    margin-left: 30px;
+}
+
+.one-one {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.one-img {
+    height: 80px;
+    align-items: center;
+}
+
+.one-one-h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    width: 150px;
+}
+
+.one-two-p {
+    color: #EAECF0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+    width: 300px;
+}
+
+.footer-two-p {
+    color: #EAECF0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-two-h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-three-p {
+    color: #EAECF0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-three-h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-four-p {
+    color: #EAECF0;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-four-h3 {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer-two {
+    gap: 12px;
+    width: 25%;
+}
+
+.footer-three {
+    gap: 12px;
+    width: 25%;
+}
+
+.footer-four {
+    gap: 12px;
+    width: 25%;
+}
+
+.end-p {
+    color: #EAECF0;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: 'Inter';
+}
+
+.end-img {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 24px;
+}
+
+.footer-end {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20%;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.image {
+    width: 30px;
+    height: 30px;
+}
+
+.show {
+    display: none;
+}
+
+.footer-bf {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 70%;
+}
+
+.mobile-dropdown {
+    display: none;
+}
+
+.product-mobile {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+    display: none;
+}
+
+.company-mobile {
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: 'Roboto', sans-serif;
+    display: none;
+}
+
+.resources-mobile {
+    color: white;
+    font-size: 20px;
+    display: none;
+}
+
+@media screen and (max-width: 480px) {
+    .footer{
+        margin: 10px;
+    }
+    .mobile-dropdown {
+        display: block;
+        flex-direction: column;
+    }
+    .footer-bf{
+        display: flex;
+        flex-direction: column;
+        width: 100% !important;
+        margin-top: 55px;
+        margin-bottom: 100%;
+    }
+    .product-mobile{
+        display: block;
+        display: flex;
+        justify-content: space-between;
+        width: 92%;
+    }
+    .company-mobile{
+        display: block;
+        display: flex;
+        justify-content: space-between;
+        width: 92%;
+    }
+    .resources-mobile{
+        display: block;
+        display: flex;
+        justify-content: space-between;
+        width: 92%;
+    }
+    .footer-two{
+        display: none;
+    }
+    .footer-three{
+        display: none;
+    }
+    .footer-four{
+        display: none;
+    }
+    .end-p{
+        display: none;
+    }
+    .end-img{
+        display: none;
+    }
+    .image{
+        display: none;
+    }
+    .show{
+        display: block;
+    }
+    .one-two-p{
+        display: none;
+    }
+    .main-p{
+        color: #EAECF0;
+    }
+    .main-img{
+        display: flex;
+        gap: 24px;
+    }
+    .footer-content{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer{
+        display: flex;
+        justify-content: flex-start;
+    }
+}
+@media screen and (max-width: 768px) {
+    .footer-content{
+        display: flex;
+        flex-direction: column;
+    }
+    .footer-one{
+        display: flex;
+        justify-content: flex-start;
+    }
+    .footer-end{
+        display: flex;
+        flex-direction: column;
+    }
+    .end-img{
+        display: flex;
+        justify-content: flex-start;
+    }
+    .footer-bf{
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+        display: flex;
+        gap: 30px;
+    }
+}
+@media screen and (min-width: 1200px) {
+    .footer-two{
+        width: 150px;
+    }
+    .footer-three{
+        width: 150px;
+    }
+    .footer-four{
+        width: 150px;
+    }
+    .footer-bf{
+        width: 60%;
+    }
+    .footer-content{
+        display: flex;
+        align-items: flex-start;
+    }
+}
+@media screen and (max-width: 470px) {
+    .footer-bf {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+    }
+    .product-mobile{
+        display: flex;
+        width: 80%;
+    }
+    .company-mobile{
+        display: flex;
+        width: 80%;
+    }
+    .resources-mobile{
+        display: flex;
+        width: 80%;
+    }
+}
+@media screen and (max-width: 460px){
+    .main-p{
+        width: 80%;
+    }
+    html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        overflow-x: hidden;
+        position: relative;
+      }
+}
+@media screen and (max-width: 405px) {
+    .product-mobile{
+        display: flex;
+        width: 70%;
+    }
+    .company-mobile{
+        display: flex;
+        width: 70%;
+    }
+    .resources-mobile{
+        display: flex;
+        width: 70%;
+    }
+    .main-p{
+        width: 65%;
+    }
+    .footer-one{
+        margin-left: 0px;
+    }
+    .one-img{
+        width: 70px;
+        height: 70px;
+    }
+    .one-one-h2{
+        font-size: 20px;
+    }
+}
